@@ -25,4 +25,4 @@
 
 ## Deployment
 
-Visit the live site at [https://movies-chi-ruby.vercel.app](https://movies-chi-ruby.vercel.app)
+Visit the live site at [https://movies.aprameyakannan.com](https://movies.aprameyakannan.com)
