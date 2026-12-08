@@ -1,28 +1,54 @@
 # Movies
 
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=for-the-badge)
+A movie search app built on the OMDb API.
 
-## About
+## Overview
 
-**Movies** is a movie search application built with **React**, **TypeScript**, and **Vite** that queries the OMDb API to find films and series by title. Search results are displayed as cards with poster images, and clicking through navigates to a detail page with expanded metadata pulled live from the API.
+Movies searches films and series by title through the OMDb API. Results appear as poster cards, and each card links to a detail page with expanded metadata fetched by IMDb ID.
 
 ## Features
 
-- Title-based movie and TV series search via the OMDb API
-- Search results page displaying poster, title, year, and media type for each match
-- Detail view with full movie metadata fetched by IMDb ID
-- Client-side routing between the home, results, and detail pages via React Router
-- Background image styling and themed UI with custom CSS
-- Built with Vite for fast development and optimized production bundles
+- Title search for movies and TV series
+- Results with poster, title, year and media type
+- Detail page with full metadata
+- Client-side routing between the home, results and detail pages
+- Themed UI with custom CSS
 
-## Technology Stack
+## Tech Stack
 
-- **Frontend**: React, TypeScript, Vite
-- **Routing**: React Router
-- **Data Source**: OMDb API (via Axios)
+- **Language:** TypeScript
+- **Framework:** React, React Router
+- **Tools:** Vite, Axios, OMDb API, Wrangler (Cloudflare)
 
-## Deployment
+## Architecture
 
-Visit the live site at [https://movies.aprameyakannan.com](https://movies.aprameyakannan.com)
+A Vite single-page app. `HomePage` takes the search, `DisplayPage` shows results and details, and `MovieCard` renders each result. Axios calls the OMDb API directly from the browser.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- An OMDb API key
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/Movies.git
+cd Movies
+npm install
+```
+
+### Usage
+
+Set `VITE_OMDB_API_KEY` in a `.env` file, then run:
+
+```sh
+npm run dev
+```
+
+Live site: https://movies.aprameyakannan.com
+
+## License
+
+MIT. See [LICENSE](LICENSE).
